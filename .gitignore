@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (API keys)
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Vector store data (can be large / regenerated)
+chroma_db/
+*.db
+*.sqlite
+
+# Eval artifacts (regeneratable)
+eval/eval_dataset.json
+eval/results.json
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.DS_Store?
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Claude Code
+.claude/
